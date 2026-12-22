@@ -52,7 +52,7 @@
     "record": "node scripts/record-session.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "klipper-doctor": "^0.5.0",
     "zod": "^4.6.7"
   },
